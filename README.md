@@ -1,1 +1,3 @@
-# Pavanrajput
+# Ducat 
+this is my first git repository
+author - Pavan Rajput
